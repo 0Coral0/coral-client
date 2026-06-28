@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "coralclient",
+  "version": "${version}",
+  "name": "Coral Client",
+  "description": "A performance-focused, utility/cosmetic Minecraft client with a custom main menu, modular HUD, and a client-side cape system. Coral (#FF7F50) and black (#0F0F0F) theme.",
+  "authors": [
+    "Coral"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/coralclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.coralclient.CoralClient"
+    ],
+    "modmenu": [
+      "net.coralclient.gui.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "coralclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "cloth-config": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

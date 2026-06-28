@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "net.coralclient.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "CapeMixin",
+    "GameRendererMixin",
+    "InGameHudMixin",
+    "KeyBindingMixin",
+    "MouseMixin",
+    "ScreenAccessor",
+    "TitleScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
